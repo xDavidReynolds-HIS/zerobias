@@ -268,22 +268,10 @@ from scratch. Recipes: the `/github-discovery` skill and
 
 ---
 
-## Working inside a sub-repo
-
-Each sub-repo is an ordinary git clone. The meta-repo doesn't track or
-pin sub-repo state — anything committed inside a sub-repo lives in
-*that sub-repo's* history only. Load the sub-repo's own docs first (see
-First-action checklist #3), branch, validate, and open the PR against
-the sub-repo's own GitHub remote (see Editing rules).
-
-Once the PR merges in that sub-repo, the work is done. **No follow-up
-meta-repo commit is needed** (and would be a no-op, since the meta-repo
-ignores sub-repo directories).
-
----
-
 ## Editing rules
 
+- **A merged sub-repo PR is the finish line** — no follow-up meta-repo
+  commit is needed (the meta-repo ignores sub-repo directories).
 - **Conventional commits everywhere** — `feat:`, `fix:`, `chore:`,
   `docs:`, `deps:`. Scope where it adds value (e.g.
   `feat(module): add Okta API client`).
